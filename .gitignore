@@ -1,0 +1,11 @@
+results/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.venv/
+
+# Provided website data stays local; keep the snapshot guide and test fixtures.
+/snapshots_zip/
+/snapshots/*
+!/snapshots/README.md
